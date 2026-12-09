@@ -13,14 +13,14 @@ apps:
         album: Week 40
         title: Beweging voordeur - wo 30-09 13:57
         takenAt: 2026-09-30T13:57:00
-        image: woensdag-fleur.png
+        image: woensdag-fleur.jpg
         description: >-
           Een jonge vrouw met een rugzak zet een fiets tegen de muur naast de voordeur. Geen auto op de oprit.
       - id: donderdag-aankomst
         album: Week 40
         title: Beweging voordeur - do 01-10 14:02
         takenAt: 2026-10-01T14:02:00
-        image: donderdag-aankomst.png
+        image: donderdag-aankomst.jpg
         description: >-
           Een donkerblauwe Volvo stationwagen staat op de oprit, kenteken gedeeltelijk leesbaar: "..-KX-..". Een man
           van rond de zestig in een donkere jas met een bruine leren tas loopt naar de voordeur.
@@ -28,14 +28,14 @@ apps:
         album: Week 40
         title: Beweging voordeur - do 01-10 15:24
         takenAt: 2026-10-01T15:24:00
-        image: donderdag-vertrek.png
+        image: donderdag-vertrek.jpg
         description: >-
           Dezelfde man in de donkere jas met de bruine leren tas loopt van de voordeur naar de donkerblauwe Volvo.
       - id: vrijdag-maarten
         album: Week 40
         title: Beweging voordeur - vr 02-10 18:58
         takenAt: 2026-10-02T18:58:00
-        image: vrijdag-maarten.png
+        image: vrijdag-maarten.jpg
         description: >-
           Een stevige man van rond de vijftig in een werkjas belt aan. Op de oprit staat een witte bestelbus met de
           tekst "Van Asperen Klussen".
@@ -43,7 +43,7 @@ apps:
         album: Week 40
         title: Beweging voordeur - vr 02-10 21:16
         takenAt: 2026-10-02T21:16:00
-        image: vrijdag-maarten-weg.png
+        image: vrijdag-maarten-weg.jpg
         description: >-
           Dezelfde man in de werkjas loopt met grote passen naar de witte bestelbus. De voordeur achter hem staat nog
           half open.
