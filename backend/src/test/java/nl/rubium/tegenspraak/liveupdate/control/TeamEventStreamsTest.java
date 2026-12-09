@@ -49,7 +49,7 @@ class TeamEventStreamsTest {
         streams.publish(TeamEvent.chat(TEAM_ID, "zaak", "de-butler"));
 
         assertThat(emitter.sentText())
-                .contains("data:{\"type\":\"CHAT\",\"caseId\":\"zaak\",\"characterId\":\"de-butler\"}");
+                .contains("data: {\"type\":\"CHAT\",\"caseId\":\"zaak\",\"characterId\":\"de-butler\"}");
     }
 
     @Test

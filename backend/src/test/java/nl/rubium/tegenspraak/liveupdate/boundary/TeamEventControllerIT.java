@@ -63,7 +63,7 @@ class TeamEventControllerIT extends IntegrationTest {
                 .andExpect(status().isOk());
 
         assertThat(stream.getResponse().getContentAsString())
-                .contains("data:{\"type\":\"CHAT\",\"caseId\":\"het-lek-bij-van-dijk\","
+                .contains("data: {\"type\":\"CHAT\",\"caseId\":\"het-lek-bij-van-dijk\","
                         + "\"characterId\":\"sanne-bakker\"}");
     }
 
